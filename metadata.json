@@ -1,0 +1,6 @@
+{
+  "name": "Boring2Brilliant AI",
+  "description": "Turn everyday tasks into rewarding missions with realistic 3D AI companions Mia and Leo, personalized Gemini task generation, hydration reminders, and XP progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
